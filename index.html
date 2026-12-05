@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumit Construction | Wholesale & Textile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #fca311;
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #fca311;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #14213d;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #14213d, #344e75);
+            color: white;
+            text-align: center;
+            padding: 85px 20px;
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #fca311;
+            color: #14213d;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .section {
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #14213d;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .info {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .info table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .info th, .info td {
+            border: 1px solid #999;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .info th {
+            background: #ead2a8;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 28px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px #ddd;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card .symbol {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #14213d;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .about {
+            background: white;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            line-height: 1.9;
+            font-size: 17px;
+        }
+
+        .contact {
+            background: #14213d;
+            color: white;
+        }
+
+        .contact h2 {
+            color: #fca311;
+        }
+
+        .contact-details {
+            max-width: 700px;
+            margin: auto;
+            text-align: left;
+            background: #1d3155;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .contact-details p {
+            padding: 11px 5px;
+            border-bottom: 1px solid #405477;
+            line-height: 1.6;
+        }
+
+        .contact-details strong {
+            color: #fca311;
+            display: inline-block;
+            min-width: 190px;
+        }
+
+        .contact-details a {
+            color: white;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            background: #0b132b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .info {
+                overflow-x: auto;
+            }
+
+            .info table {
+                min-width: 550px;
+            }
+
+            .contact-details strong {
+                display: block;
+                min-width: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>SUMIT CONSTRUCTION</h1>
+        <p>Wholesale & Textile Business</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+        <a href="#classification">Details</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <h2>Welcome to Sumit Construction</h2>
+
+        <p>
+            Wholesale Textile Trading Business
+            <br>
+            Fabrics, Clothing, Yarn and Textile Products.
+        </p>
+
+        <a href="#products" class="btn">Explore Products</a>
+    </section>
+
+    <!-- Classification Details -->
+    <section class="section" id="classification">
+
+        <h2>Business Classification</h2>
+
+        <div class="info">
+            <table>
+                <tr>
+                    <th>S.No.</th>
+                    <th>Classification Year</th>
+                    <th>Enterprise Type</th>
+                    <th>Classification Date</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>2026-27</td>
+                    <td>Micro</td>
+                    <td>05/12/2026</td>
+                </tr>
+            </table>
+
+            <h3 style="margin-top:25px;">MANUFACTURING</h3>
+            <p style="margin-top:12px;">Category: GENERAL</p>
+        </div>
+
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+
+        <h2>Our Products</h2>
+
+        <div class="products">
+
+            <div class="card">
+                <div class="symbol">🧵</div>
+                <h3>Textile Fabrics</h3>
+                <p>Wholesale of different types of fabrics and textile materials.</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">👕</div>
+                <h3>Clothing</h3>
+                <p>Wholesale trading of garments and clothing products.</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">🪡</div>
+                <h3>Yarn</h3>
+                <p>Textile yarn and related wholesale materials.</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">🛏️</div>
+                <h3>Household Linen</h3>
+                <p>Household linen and home furnishing textile products.</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">🏠</div>
+                <h3>Floor Coverings</h3>
+                <p>Floor coverings, carpets and related textile products.</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">⚽</div>
+                <h3>Sports Clothes</h3>
+                <p>Wholesale trading of sportswear and sports clothing.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+
+        <h2>About Our Business</h2>
+
+        <p>
+            Sumit Construction is a business based in
+            Dhoula Colony, Ludhiana, Punjab.
+
+            The business activity includes wholesale trading
+            of textiles, fabrics, yarn, household linen,
+            clothing, floor coverings, tapestry and sports clothes.
+
+            We focus on wholesale trading and supplying
+            textile-related products.
+        </p>
+
+    </section>
+
+    <!-- NIC Details -->
+    <section class="section">
+
+        <h2>Business Activity Details</h2>
+
+        <div class="info">
+            <table>
+                <tr>
+                    <th>NIC 2 Digit</th>
+                    <th>NIC 4 Digit</th>
+                    <th>NIC 5 Digit</th>
+                    <th>Activity</th>
+                </tr>
+
+                <tr>
+                    <td>
+                        46 - Wholesale trade, except of motor vehicles and motorcycles
+                    </td>
+
+                    <td>
+                        4641 - Wholesale of textiles, clothing and footwear
+                    </td>
+
+                    <td>
+                        46411 - Wholesale of textiles, fabrics, yarn,
+                        household linen, articles of clothing,
+                        floor coverings and tapestry, sports clothes
+                    </td>
+
+                    <td>Trading</td>
+                </tr>
+            </table>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-details">
+
+            <p>
+                <strong>Business Name:</strong>
+                Sumit Construction
+            </p>
+
+            <p>
+                <strong>Flat/Door/Block No.:</strong>
+                52
+            </p>
+
+            <p>
+                <strong>Building Name:</strong>
+                Dhoula
+            </p>
+
+            <p>
+                <strong>Village/Town:</strong>
+                Dhoula Colony
+            </p>
+
+            <p>
+                <strong>Block:</strong>
+                1
+            </p>
+
+            <p>
+                <strong>Road/Street/Lane:</strong>
+                Khasi Kalan Road
+            </p>
+
+            <p>
+                <strong>City:</strong>
+                Ludhiana
+            </p>
+
+            <p>
+                <strong>State:</strong>
+                Punjab
+            </p>
+
+            <p>
+                <strong>District:</strong>
+                Ludhiana
+            </p>
+
+            <p>
+                <strong>PIN Code:</strong>
+                141007
+            </p>
+
+            <p>
+                <strong>Mobile:</strong>
+                <a href="tel:9465234407">9465234407</a>
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:sukumarmit076@gmail.com">
+                    sukumarmit076@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sumit Construction. All Rights Reserved.</p>
+        <p>Wholesale & Textile Trading</p>
+    </footer>
+
+</body>
+</html>
